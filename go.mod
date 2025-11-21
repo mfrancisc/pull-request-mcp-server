@@ -1,4 +1,4 @@
-module pull-request-mcp-server
+module github.com/mfrancisc/pull-request-mcp-server
 
 go 1.25
 

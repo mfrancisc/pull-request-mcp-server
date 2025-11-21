@@ -91,7 +91,15 @@ The server provides the following tools:
 
 ## Requirements
 
-- Go 1.21 or later
+- Go 1.25 or later
 - Git installed and available in PATH
 - Repository must be a valid git repository
 - Base branch must exist in the repository
+
+## TODO
+
+Upcoming features planned for future releases:
+
+- **Custom Template Folders**: Ability to provide local folder with custom templates
+- **Git Repo Templates**: Support for git repo based templates
+- **GitHub PR Integration**: Tool for opening the PR in GitHub
